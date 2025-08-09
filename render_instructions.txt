@@ -1,0 +1,6 @@
+Render deployment notes:
+- Create a new Web Service or Background Worker (Python)
+- Use the provided zip or create a git repo
+- For Background Worker, set the start command: python main.py
+- Set environment variables according to .env.example
+- Set instance to free plan; the service will run continuously (may restart occasionally)

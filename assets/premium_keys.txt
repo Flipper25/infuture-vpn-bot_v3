@@ -1,0 +1,1 @@
+vless://caa50913-3716-42cb-9e13-7702d55e3395@62.60.244.231:443?type=tcp&security=reality&pbk=J3CZC9YNVkfQuxBIheCJoHGHKXeLXLrh08AvMIMd4ks&fp=chrome&sni=tesla.com&sid=49&spx=%2F&flow=xtls-rprx-vision#1Year-kfv2ddem
